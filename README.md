@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hi, I'm Aritra 👋. I enjoy building software that is simple to use, easy to maintain, and genuinely useful. I care about clean code, solid fundamentals, and continuous improvement.<br><br>🔭 Working on personal and open-source projects (see below)<br>🌱 Currently sharpening my skills in software engineering, system design, and cloud<br>🤝 Open to collaboration, internships, and interesting problems<br>💬 Feel free to reach out on LinkedIn
+I am a Computer Science and Engineering graduate from Premier University, passionate about backend development and building practical software solutions.
+
+- 💻 Focused on Python, Django, and Django REST Framework.
+- 🚀 Building backend applications and REST APIs.
+- 🤖 Interested in Machine Learning and Artificial Intelligence.
+- 🌱 Continuously learning and improving my software development skills.
+- 🤝 Open to Django Developer opportunities and collaboration.
 
 
 ## 🌐 Socials:
